@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Backup
+backup/
+*.dump
+*.tar.gz
+
+# Configs e credenciais
+config/service_account.json
+.env*
+!.env.example
+

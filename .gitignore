@@ -1,0 +1,14 @@
+﻿# segredos
+config/service_account.json
+service_account.json
+.env
+.env.*
+
+# lixo de build
+__pycache__/
+*.pyc
+backup/
+
+# IDEs
+.vscode/
+.idea/
